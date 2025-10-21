@@ -7,11 +7,18 @@
     */
 
     //ENTRADA
-
-
+        let lista = ['arara', 'para', 'radar', 'tomate', 'osso', 'ana', 'casa', 'ovo'];
+        let palindromos = []
+        let palavraInvertida 
+      
     //PROCESSAMENTO
-
+    for( let palavra of lista) {
+      palavraInvertida = Array.from(palavra).reverse().join('')
+      if (palavra === palavraInvertida) {
+        palindromos.push(palavra)
+      }
+    }
 
     //SAÍDA
-
+    document.write(`a lista dos palindromos é de ${palindromos}`)
 </script>

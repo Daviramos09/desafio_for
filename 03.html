@@ -6,4 +6,29 @@
     Usando for...of, crie um novo array contendo apenas as cidades da lista original que começam com a letra informada pelo usuário.
     Ao final, exiba o novo array com as cidades que atenderam a condição estabelecida.
     */
+
+
+
+    //Entrada
+      let cidades = ["Recife", "Salvador", "Rio de Janeiro", "São Paulo", "Manaus"];
+      let letraInformada = prompt(`informe uma letra`).toUpperCase()
+    let cidadesCaletra = []
+    let palavra 
+    let primeiraLetra
+    //Processamento
+    for(let cidade of cidades) {
+       palavra = Array.from(cidade)
+        if(palavra[0] === letraInformada) {
+         cidadesCaletra.push(cidade)
+        }
+    } 
+
+    //Saída
+ document.write(`a lista das cidades que começam com a letra informada é ${cidadesCaletra}`)
+
+
+
+
+
+
 </script>

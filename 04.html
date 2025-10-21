@@ -8,13 +8,17 @@
     */
 
     //Entrada
-
-
+    let distancias = [100, 130, 180, 150];
+    let soma = 0
+    let kh = 0
     //Processamento
-
+   for(let quilometros of distancias) {
+    soma += quilometros
+    kh = soma / 10
+   }
 
     //Saída
-
+    document.write(`a quilometragem total é de ${soma}km <br> e a distancia percorrida por hora foi ${kh}km/h`)
 
     /*
     A viagem teve extensão total de 560 Km e a distância percorrida por hora foi de 56 Km.

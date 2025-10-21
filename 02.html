@@ -8,13 +8,17 @@
     */
 
     //Entrada
-
-
+    let distancias = [1400, 1200, 2600, 800, 800, 400];
+    let soma = 0
+    let ph = 0
     //Processamento
-
+   for ( let trecho of distancias) {
+    soma += trecho
+    ph = soma / 2
+   }
 
     //Saída
-
+    document.write(`a distancia total que ela percorreu foi de ${soma} metros <br> e a distancia percorrida por hora foi de ${ph} metros`)
 
     /*
     A pessoa percorreu 7200 metros em duas horas. Portanto percorreu 3600 metros por hora.

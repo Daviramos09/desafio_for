@@ -7,4 +7,20 @@ Usando for...of, calcule o preço total da compra, aplicando o desconto informad
 Apresente para o usuário qual será o valor final da compra.
     */
    
+ let carrinhoDeCompras = [50.00, 15.50, 120.00, 80];
+ const porcentagem = Number(prompt(`ìnforme a porcentagem de desconto que sera aplicado no produto (sem a necessidade de %)`))
+ let soma = 0
+ let desconto = porcentagem / 100
+ 
+
+for(let produto of carrinhoDeCompras) {
+   if(produto > 60) {
+    soma += produto - (produto * desconto)
+   }
+   else {
+    soma += produto;
+   }
+}
+
+document.write(` o valor final da compra é ${soma.toFixed(2)}R$`);
 </script>
